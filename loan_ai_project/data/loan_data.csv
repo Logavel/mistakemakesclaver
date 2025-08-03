@@ -1,0 +1,6 @@
+Gender,Married,Education,ApplicantIncome,LoanAmount,Credit_History,Loan_Status
+Male,Yes,Graduate,5000,130,1,Y
+Female,No,Not Graduate,3000,100,1,N
+Male,Yes,Graduate,4000,150,1,Y
+Female,Yes,Graduate,2500,120,1,N
+Male,No,Not Graduate,6000,200,1,Y
